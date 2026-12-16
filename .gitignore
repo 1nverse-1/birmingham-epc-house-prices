@@ -1,0 +1,4 @@
+# Raw and linked data are not redistributed (EPC address fields carry separate copyright conditions).
+data/
+.DS_Store
+__pycache__/

@@ -1,0 +1,27 @@
+{
+ "all_pairs_within_2y": {
+  "pairs": 58891,
+  "area_diff_over_10pct_%": 25.7,
+  "area_diff_over_20pct_%": 12.3,
+  "median_area_diff_%": 3.1,
+  "rating_up_%": 32.0,
+  "rating_down_%": 15.3
+ },
+ "no_retrofit_pairs": {
+  "pairs": 37620,
+  "area_diff_over_10pct_%": 24.5,
+  "area_diff_over_20pct_%": 11.7,
+  "median_area_diff_%": 2.9,
+  "rating_up_%": 32.5,
+  "rating_down_%": 14.2
+ },
+ "no_retrofit_pairs_before_2025-06": {
+  "pairs": 33298,
+  "area_diff_over_10pct_%": 24.4,
+  "area_diff_over_20pct_%": 11.9,
+  "median_area_diff_%": 2.7,
+  "rating_up_%": 32.2,
+  "rating_down_%": 14.5
+ },
+ "properties_with_uprn_%": 100.0
+}

@@ -1,0 +1,98 @@
+{
+ "standard_sales": 28666,
+ "match_counts": {
+  "before_sale": 27894,
+  "no_address": 550,
+  "after_sale": 156,
+  "no_postcode": 66
+ },
+ "analysis_n": 27888,
+ "by_band": [
+  {
+   "band": "A/B",
+   "n": 2903,
+   "median_price": 277000.0,
+   "median_ppsm": 3803.0,
+   "median_area": 72.0,
+   "share_%": 10.0
+  },
+  {
+   "band": "C",
+   "n": 7565,
+   "median_price": 218000.0,
+   "median_ppsm": 2840.0,
+   "median_area": 77.0,
+   "share_%": 27.0
+  },
+  {
+   "band": "D",
+   "n": 13539,
+   "median_price": 238000.0,
+   "median_ppsm": 2932.0,
+   "median_area": 83.0,
+   "share_%": 48.0
+  },
+  {
+   "band": "E",
+   "n": 3290,
+   "median_price": 225000.0,
+   "median_ppsm": 2717.0,
+   "median_area": 84.0,
+   "share_%": 12.0
+  },
+  {
+   "band": "F/G",
+   "n": 591,
+   "median_price": 190000.0,
+   "median_ppsm": 2432.0,
+   "median_area": 80.0,
+   "share_%": 2.0
+  }
+ ],
+ "regression_vs_D": {
+  "A/B": {
+   "pct": -4.3,
+   "ci_low": -7.6,
+   "ci_high": -0.9,
+   "p": 0.0129
+  },
+  "C": {
+   "pct": 0.1,
+   "ci_low": -0.9,
+   "ci_high": 1.1,
+   "p": 0.8381
+  },
+  "E": {
+   "pct": -4.7,
+   "ci_low": -6.0,
+   "ci_high": -3.3,
+   "p": 0.0
+  },
+  "F/G": {
+   "pct": -12.6,
+   "ci_low": -14.5,
+   "ci_high": -10.5,
+   "p": 0.0
+  }
+ },
+ "r2": 0.745,
+ "reg_n": 27888,
+ "regression_houses_only": {
+  "A/B": 3.0,
+  "C": 0.3,
+  "E": -3.9,
+  "F/G": -11.8
+ },
+ "value_share_FG_%": 1.8,
+ "value_share_below_C_%": 62.8,
+ "count_share_below_C_%": 62.5,
+ "below_C_with_potential_C_or_better_%": 97.5,
+ "epc_age_at_sale_median_y": 0.9,
+ "epc_older_than_10y_%": 1.9,
+ "epc_older_than_5y_%": 23.2,
+ "epc_with_uprn_%": 99.1,
+ "properties_with_multiple_epcs_%": 44.9,
+ "multi_epc_area_diff_over_10pct_%": 36.3,
+ "multi_epc_property_type_disagree_%": 5.6,
+ "sales_type_mismatch_%": 0.8
+}
